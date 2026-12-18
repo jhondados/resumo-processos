@@ -1,5 +1,7 @@
 # ⚖️ Resumo Inteligente de Processos
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/resumo-processos/
+
 > Resumo automático de processos judiciais com LLM. Sintetiza autos volumosos, extrai fatos, pedidos e andamento em minutos.
 
 **🌐 Demo ao vivo (web app interativo):** https://jhondados.github.io/resumo-processos/
